@@ -1,0 +1,17 @@
+package springmvc.controller;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Controller;
+import org.springframework.web.servlet.ModelAndView;
+
+import springmvc.dao.PilotDao;
+
+@Controller
+public class PilotController {
+	
+	@Autowired
+	ModelAndView mav;
+	
+	@Autowired
+	PilotDao pdao;
+}

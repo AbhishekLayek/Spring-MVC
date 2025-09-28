@@ -1,0 +1,26 @@
+<%@page import="springmvc.dto.PilotDto"%>
+<%@page import="java.util.List"%>
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<% List<PilotDto> list = (List<PilotDto>)request.getAttribute("msg"); %>
+<table border="">
+		<tr>
+			<th>Email</th>
+			<th>Password</th>
+		</tr>
+		<% for(PilotDto p : list){ %>
+		<tr>
+			<td><%= p.getEmail() %></td>
+			<td><%= p.getPassword() %></td>
+		</tr>
+		<% } %>
+	</table>
+</body>
+</html>

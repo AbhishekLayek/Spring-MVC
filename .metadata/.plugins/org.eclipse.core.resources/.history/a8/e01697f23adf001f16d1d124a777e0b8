@@ -1,0 +1,10 @@
+<html>
+<body>
+<h2><%= "SPRING MVC CRUD OPERATIONS" %></h2>
+<a href="insert.jsp">Insert Record</a>
+<a href="findbyid.jsp">Find Record By Id</a>
+<a href="deletebyid.jsp">Delete Record By Id</a>
+<a href="findall.jsp">Find All Record</a>
+<a href="deleteall.jsp">Delete All Record</a>
+</body>
+</html>

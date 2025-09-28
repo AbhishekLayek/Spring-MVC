@@ -1,0 +1,23 @@
+<%@page import="springmvc.dto.PilotDto"%>
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Display Data</title>
+</head>
+<body>
+	<% PilotDto pdto = (PilotDto)request.getAttribute("msg"); %>
+	<table>
+		<tr>
+			<th>Email</th>
+			<th>Password</th>
+		</tr>
+		<tr>
+			<td><%= pdto.getEmail() %></td>
+			<td><%= pdto.getPassword() %></td>
+		</tr>
+	</table>
+</body>
+</html>

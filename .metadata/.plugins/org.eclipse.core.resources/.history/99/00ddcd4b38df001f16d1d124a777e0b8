@@ -1,0 +1,28 @@
+package springmvc.controller;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.ModelAttribute;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.servlet.ModelAndView;
+
+import springmvc.dao.PilotDao;
+import springmvc.dto.PilotDto;
+
+@Controller
+public class PilotController {
+	
+	@Autowired
+	ModelAndView mav;
+	
+	@Autowired
+	PilotDao pdao;
+	
+	@RequestMapping("/insert")
+	public ModelAndView insertData(@ModelAttribute PilotDto pdto) {
+		String msg = pdao.insert(pdto);
+		mav.addObject("msg", msg);
+		mav.setViewName("display.jsp");
+		return mav;
+	}
+}

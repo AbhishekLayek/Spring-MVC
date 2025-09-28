@@ -1,0 +1,7 @@
+127.0.0.1 - - [04/Feb/2025:01:08:13 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [04/Feb/2025:01:08:15 +0530] "GET /SpringMVC/ HTTP/1.1" 200 2130
+0:0:0:0:0:0:0:1 - - [04/Feb/2025:01:08:15 +0530] "GET /favicon.ico HTTP/1.1" 404 762
+0:0:0:0:0:0:0:1 - - [04/Feb/2025:01:08:25 +0530] "GET /SpringMVC/login?email=abhisheklayek86%40gmail.com&password=Abhi%401519 HTTP/1.1" 200 2157
+0:0:0:0:0:0:0:1 - - [04/Feb/2025:01:08:31 +0530] "GET /SpringMVC/login?email=abhisheklayek86%40gmail.com&password=123 HTTP/1.1" 200 2157
+0:0:0:0:0:0:0:1 - - [04/Feb/2025:01:08:40 +0530] "GET /SpringMVC/login?email=abhisheklayek86%40gmail.com&password=Abhi1519 HTTP/1.1" 200 2157
+0:0:0:0:0:0:0:1 - - [04/Feb/2025:01:08:48 +0530] "GET /SpringMVC/login?email=abhisheklayek86%40gmail.com&password=Abhi%40159 HTTP/1.1" 200 2157
